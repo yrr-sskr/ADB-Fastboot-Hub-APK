@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D1117"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ADB &amp; FASTBOOT HUB — KING EDITION"
+        android:textColor="#58A6FF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etFilePath"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="File path (/sdcard/boot.img ya rom.zip)"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#8B949E"
+        android:background="#161B22"
+        android:padding="10dp"
+        android:textSize="13sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView android:text="ADB &amp; REBOOT" android:textColor="#3FB950" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="6dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnAdbDevices" android:text="Devices" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="11sp"/>
+                <Button android:id="@+id/btnAdbInfo" android:text="Info" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="11sp"/>
+                <Button android:id="@+id/btnAdbLogcat" android:text="Logcat" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="11sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnRebootSystem" android:text="System" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnRebootRecovery" android:text="Recovery" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnRebootBootloader" android:text="BL" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnRebootFastbootd" android:text="FBd" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnRebootEdl" android:text="EDL" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+            </LinearLayout>
+
+            <TextView android:text="SIDELOAD &amp; APK" android:textColor="#3FB950" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="6dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnSideload" android:text="ADB Sideload ZIP" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="11sp"/>
+                <Button android:id="@+id/btnInstallApk" android:text="Install APK" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="11sp"/>
+            </LinearLayout>
+
+            <TextView android:text="FASTBOOT &amp; SLOTS" android:textColor="#D29922" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="6dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnFbDevices" android:text="FB List" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnFbGetVar" android:text="GetVar" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnSlotCheck" android:text="Slot?" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnSlotA" android:text="Set A" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnSlotB" android:text="Set B" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnFbReboot" android:text="FB Reboot" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnFbRebootBL" android:text="To BL" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnFbRebootFastbootd" android:text="To FBd" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+            </LinearLayout>
+
+            <TextView android:text="FLASHING &amp; BOOTLOADER" android:textColor="#F85149" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="6dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnFlashBoot" android:text="Boot" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnFlashInitBoot" android:text="InitBoot" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnFlashRecovery" android:text="Rec" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnFlashVbmeta" android:text="Vbmeta" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+                <Button android:id="@+id/btnFbWipe" android:text="Wipe" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="10sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnBlUnlock" android:text="Flashing Unlock" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="11sp"/>
+                <Button android:id="@+id/btnOemUnlock" android:text="OEM Unlock" android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="11sp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="6dp">
+        <EditText
+            android:id="@+id/etCustomCmd"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:hint="Custom adb/fastboot cmd..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8B949E"
+            android:background="#161B22"
+            android:padding="8dp"
+            android:textSize="12sp"/>
+        <Button android:id="@+id/btnRunCustom" android:text="Run" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp"/>
+        <Button android:id="@+id/btnClearLog" android:text="Clr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="11sp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:background="#010409"
+        android:padding="8dp"
+        android:layout_marginTop="6dp">
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADB Fastboot Hub Ready.\n"
+            android:textColor="#3FB950"
+            android:fontFamily="monospace"
+            android:textSize="11sp" />
+    </ScrollView>
+</LinearLayout>
